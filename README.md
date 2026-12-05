@@ -16,9 +16,8 @@ Find which districts fall within 5 km of the Padma River.
 2. Created 5 km buffer around the river
 3. Selected the districts the buffer touches
 
-## Result
-padama_studyarea.jpg
-
+## Resulthttps:
+pabna_studyarea.jpg
 ## Tools
 QGIS / ArcGIS
 
